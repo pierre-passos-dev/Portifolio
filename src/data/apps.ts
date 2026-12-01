@@ -29,6 +29,28 @@ export const campier = {
 
 export const apps: App[] = [
   {
+    slug: 'cronobolha',
+    nome: 'Cronobolha',
+    icone: '/apps/cronobolha.webp',
+    descPt: 'Cronômetro, temporizador e sequências numa bolha que fica por cima dos outros apps: o tempo segue à vista enquanto se usa o celular.',
+    descEn: 'Stopwatch, timer and interval sequences in a bubble that floats over other apps, so the time stays in sight while you use your phone.',
+    destaquesPt: [
+      'Bolha e serviço em primeiro plano em Kotlin, com as telas em Flutter',
+      'Desenho próprio em Canvas: formas, anel, enchimento e efeitos',
+      'Alarme exato para avisar no fim de cada etapa, com o app fechado',
+      'Licença da compra assinada, conferida num servidor sem banco de dados',
+    ],
+    destaquesEn: [
+      'Bubble and foreground service in Kotlin, with the screens in Flutter',
+      'Custom Canvas drawing: shapes, ring, fill and effects',
+      'Exact alarm to alert at the end of each step, even with the app closed',
+      'Signed purchase license, checked by a server with no database',
+    ],
+    tags: ['Flutter', 'Dart', 'Kotlin', 'Cloudflare Workers'],
+    status: 'teste-fechado',
+    site: 'https://campier.app/cronobolha/',
+  },
+  {
     slug: 'financeiro',
     nome: 'Controle Financeiro',
     icone: '/apps/financeiro.webp',
@@ -48,6 +70,7 @@ export const apps: App[] = [
     ],
     tags: ['Flutter', 'Dart', 'SQLite', 'Drift', 'Riverpod'],
     status: 'teste-fechado',
+    site: 'https://campier.app/financeiro/',
   },
   {
     slug: 'parcelas',
