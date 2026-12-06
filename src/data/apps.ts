@@ -90,6 +90,6 @@ export const apps: App[] = [
     ],
     tags: ['Flutter', 'Dart', 'SQLite', 'Riverpod', 'Kotlin'],
     status: 'em-breve',
-    site: 'https://campier.app/parcelas/',
+    site: 'https://campier.app/ate-quitar/',
   },
 ];
