@@ -31,7 +31,7 @@ export const apps: App[] = [
   {
     slug: 'cronobolha',
     nome: 'Cronobolha',
-    icone: '/apps/cronobolha.webp',
+    icone: '/apps/cronobolha.webp?v=74de66d',
     descPt: 'Cronômetro, temporizador e sequências numa bolha que fica por cima dos outros apps: o tempo segue à vista enquanto se usa o celular.',
     descEn: 'Stopwatch, timer and interval sequences in a bubble that floats over other apps, so the time stays in sight while you use your phone.',
     destaquesPt: [
@@ -75,7 +75,7 @@ export const apps: App[] = [
   {
     slug: 'parcelas',
     nome: 'Até Quitar',
-    icone: '/apps/ate-quitar.webp',
+    icone: '/apps/ate-quitar.webp?v=11ba37a',
     descPt: 'Acompanhe financiamentos e consórcios de carro, moto ou imóvel. Veja quanto já pagou, quanto falta e quando está prevista a quitação.',
     descEn: 'Track car, motorcycle and home financing and Brazilian consórcios. See how much you’ve paid, what remains, and your estimated payoff date.',
     destaquesPt: [
