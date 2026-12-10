@@ -31,7 +31,7 @@ export const apps: App[] = [
   {
     slug: 'cronobolha',
     nome: 'Cronobolha',
-    icone: '/apps/cronobolha.webp?v=74de66d',
+    icone: '/apps/cronobolha.webp?v=bd9bd13',
     descPt: 'Cronômetro, temporizador e sequências numa bolha que fica por cima dos outros apps: o tempo segue à vista enquanto se usa o celular.',
     descEn: 'Stopwatch, timer and interval sequences in a bubble that floats over other apps, so the time stays in sight while you use your phone.',
     destaquesPt: [
@@ -52,8 +52,8 @@ export const apps: App[] = [
   },
   {
     slug: 'financeiro',
-    nome: 'Controle Financeiro',
-    icone: '/apps/financeiro.webp',
+    nome: 'Bifrost',
+    icone: '/apps/financeiro.webp?v=9a679b1',
     descPt: 'Controle de gastos e receitas do mês: você escreve ou fala “gastei 50 no mercado ontem” e o app preenche valor, categoria e data.',
     descEn: 'Tracks monthly spending and income: you type or say “spent 50 at the grocery store yesterday” and the app fills in the amount, category and date.',
     destaquesPt: [
@@ -75,7 +75,7 @@ export const apps: App[] = [
   {
     slug: 'parcelas',
     nome: 'Até Quitar',
-    icone: '/apps/ate-quitar.webp?v=11ba37a',
+    icone: '/apps/ate-quitar.webp?v=b4a200b',
     descPt: 'Acompanhe financiamentos e consórcios de carro, moto ou imóvel. Veja quanto já pagou, quanto falta e quando está prevista a quitação.',
     descEn: 'Track car, motorcycle and home financing and Brazilian consórcios. See how much you’ve paid, what remains, and your estimated payoff date.',
     destaquesPt: [
