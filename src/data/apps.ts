@@ -75,7 +75,7 @@ export const apps: App[] = [
   {
     slug: 'parcelas',
     nome: 'Até Quitar',
-    icone: '/apps/ate-quitar.webp?v=b4a200b',
+    icone: '/apps/ate-quitar.webp?v=c0e54aa',
     descPt: 'Acompanhe financiamentos e consórcios de carro, moto ou imóvel. Veja quanto já pagou, quanto falta e quando está prevista a quitação.',
     descEn: 'Track car, motorcycle and home financing and Brazilian consórcios. See how much you’ve paid, what remains, and your estimated payoff date.',
     destaquesPt: [
